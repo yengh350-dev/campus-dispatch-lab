@@ -1,0 +1,32 @@
+# Synthetic campus. Each undirected road weight is a positive travel time in minutes.
+node Gate
+node Library
+node Lab
+node Clinic
+node Commons
+node Studio
+node DormEast
+node DormWest
+node Depot
+node Gym
+node Garden
+node Annex
+road Gate Library 5
+road Gate Depot 3
+road Depot Library 3
+road Depot DormWest 5
+road Depot Commons 4
+road Library Lab 4
+road Library Commons 2
+road Commons Clinic 3
+road Lab Clinic 2
+road Lab Studio 3
+road Studio DormEast 4
+road Clinic DormEast 2
+road Commons DormWest 5
+road Commons Garden 3
+road DormWest Gym 3
+road Garden Gym 2
+road Gym DormEast 6
+road Garden Studio 4
+road Studio Annex 2

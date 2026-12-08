@@ -1,0 +1,21 @@
+summary
+new RX-17 Depot DormEast 3
+new BK-02 Library Studio 1
+new SP-08 Clinic Annex 3
+close Studio Annex
+dispatch Mei
+find RX-17
+close Clinic DormEast
+find RX-17
+reroute RX-17
+find RX-17
+deliver RX-17
+dispatch Jun
+open Studio Annex
+dispatch Mei
+list priority
+summary
+undo
+summary
+redo
+summary
